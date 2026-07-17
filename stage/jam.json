@@ -1,0 +1,6 @@
+{
+  "testCommand": {
+    "binary": "python3",
+    "args": ["-m", "pytest", "-q"]
+  }
+}
